@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/erickpolancodev/erickpolancodev/main/assets/banner.svg" alt="Erick Polanco, ErickPolancoDev: Tech Lead y desarrollador full-stack de LatAm" width="100%">
+  <img src="https://raw.githubusercontent.com/erickpolancodev/erickpolancodev/main/assets/banner.svg?v=2" alt="Erick Polanco, ErickPolancoDev: Tech Lead y desarrollador full-stack de LatAm" width="100%">
 
   <h3>Tu negocio no duerme. Tu web y tu WhatsApp tampoco deberían.</h3>
 
@@ -47,7 +47,7 @@ flowchart LR
 ## 🛠️ Stack
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/erickpolancodev/erickpolancodev/main/assets/stack.svg" alt="Stack: PHP, Laravel, Node.js, React, Next.js, PostgreSQL, Redis, n8n, WhatsApp Cloud API, Docker y más" width="100%">
+  <img src="https://raw.githubusercontent.com/erickpolancodev/erickpolancodev/main/assets/stack.svg?v=2" alt="Stack: PHP, Laravel, Node.js, React, Next.js, PostgreSQL, Redis, n8n, WhatsApp Cloud API, Docker y más" width="100%">
 </div>
 
 ## 🚀 Proyectos

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Erick Polanco, ErickPolancoDev: Tech Lead y desarrollador full-stack de LatAm">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset="0.55" stop-color="#101845"/><stop offset="1" stop-color="#1d1163"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<radialGradient id="g1"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.09"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="18" fill="url(#dots)"/>
+<circle cx="1010" cy="70" r="230" fill="url(#g1)"><animate attributeName="cx" values="1010;930;1010" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="70;120;70" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="1100" cy="290" r="200" fill="url(#g2)"><animate attributeName="cx" values="1100;1020;1100" dur="11s" repeatCount="indefinite"/></circle>
+<g font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+<text x="64" y="88" fill="#7dd3fc" font-size="16" font-weight="600" letter-spacing="4">TECH LEAD · FULL-STACK · LATAM</text>
+<text x="64" y="168" fill="#ffffff" font-size="68" font-weight="800">Erick Polanco</text>
+<rect x="64" y="186" width="220" height="5" rx="2.5" fill="url(#ac)"><animate attributeName="width" values="60;220;60" dur="5s" repeatCount="indefinite"/></rect>
+<text x="64" y="232" fill="url(#ac)" font-size="30" font-weight="700">ErickPolancoDev</text>
+<text x="64" y="274" fill="#cbd5e1" font-size="21">Agentes de IA para WhatsApp · Automatizaciones · Apps web a la medida</text>
+</g>
+<g transform="translate(900,214)" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">
+<rect width="236" height="64" rx="32" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.22"/>
+<circle cx="34" cy="32" r="7" fill="#22c55e"><animate attributeName="r" values="7;10;7" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="56" y="39" fill="#e2e8f0" font-size="19" font-weight="600">Disponible para proyectos</text>
+</g>
+</svg>
